@@ -1,0 +1,15 @@
+{
+  "job_title": "Junior Software Engineer",
+  "organization": "TFE Hotels",
+  "role_category": "software",
+  "location": "Ultimo, Sydney NSW",
+  "work_rights_quote": "We welcome applications from candidates who hold unrestricted working rights in Australia. Please note that TFE Hotels is unable to offer visa sponsorship for this position",
+  "graduation_requirement": "Recent graduates or early-career engineer",
+  "experience_requirement": "A degree in Computer Science, Software Engineering, Information Systems or a related field, or equivalent practical experience. Up to two years' experience, including internships, graduate programs, university assignments or personal projects",
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "full_work_rights",
+  "application_status": "not_stated",
+  "required_skills": ["Python", "C#", "JavaScript or TypeScript", "JSON", "XML", "basic cloud concepts"],
+  "preferred_skills": ["Microsoft Azure", "React", ".NET or Node.js", "Git", "SQL", "Power Automate", "LLM APIs or AI-assisted development tools"]
+}

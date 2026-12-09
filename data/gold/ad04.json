@@ -1,0 +1,37 @@
+{
+  "job_title": "Artificial Intelligence Intern",
+  "organization": "Cassandra Research Pty Ltd",
+  "role_category": "ml_ai",
+  "location": "Australia (remote)",
+  "work_rights_quote": "Australian work rights (citizen, PR, or valid student visa).",
+  "graduation_requirement": "Currently enrolled in, or recently graduated from, a Bachelor’s or Master’s program in Computer Science, Data Science, Software Engineering, Mathematics, Statistics, or a related field",
+  "experience_requirement": null,
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "student_visa_ok",
+  "application_status": "closed",
+  "required_skills": [
+    "Python",
+    "scikit-learn",
+    "TensorFlow",
+    "PyTorch",
+    "data structures and algorithms",
+    "advanced data analysis",
+    "Google Workspace",
+    "Microsoft Office"
+  ],
+  "preferred_skills": [
+    "SQL",
+    "JavaScript",
+    "R",
+    "AWS",
+    "GCP",
+    "Azure",
+    "MLOps tools",
+    "Jira",
+    "Trello",
+    "Notion",
+    "tax/legal/health AI",
+    "project management tools"
+  ]
+}

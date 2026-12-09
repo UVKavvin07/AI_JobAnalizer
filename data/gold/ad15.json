@@ -1,0 +1,15 @@
+{
+  "job_title": "Junior Data Consultant / Junior Data Engineer",
+  "organization": "TL Consulting Group",
+  "role_category": "data_science",
+  "location": "Sydney NSW",
+  "work_rights_quote": "Candidates must have valid visa with full work rights in Australia. Visas will not be transferred or sponsored.",
+  "graduation_requirement": "Recent graduate or up to 2 years of experience in data analytics, data engineering or a related field, gained through employment, internships, or university projects",
+  "experience_requirement": "Bachelor’s degree in data Analytics, Computer Science, Information Technology, Engineering, or a related discipline. Recent graduate or up to 2 years of experience in data analytics, data engineering or a related field, gained through employment, internships, or university projects",
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "full_work_rights",
+  "application_status": "not_stated",
+  "required_skills": ["SQL", "data querying", "databases", "data modelling concepts.", "Power BI", "Tableau", "Excel", "Python", "R", "ETL processes", "data warehousing", "cloud platforms", "Azure", "Fabric", "Databricks"],
+  "preferred_skills": ["Relevant certifications or training in Microsoft, Azure, Power BI, or data analytics are advantageous"]
+}

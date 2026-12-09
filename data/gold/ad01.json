@@ -1,0 +1,25 @@
+{
+  "job_title": "Applied AI Engineer",
+  "organization": "OpenAI",
+  "role_category": "ml_ai",
+  "location": "Sydney, New South Wales, Australia (hybrid)",
+  "work_rights_quote": null,
+  "graduation_requirement": null,
+  "experience_requirement": "demonstrated track record of designing, building, and delivering AI or machine-learning systems in enterprise environments, including taking systems from prototype to production",
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "not_stated",
+  "application_status": "not_stated",
+  "required_skills": [
+  "Python",
+  "building and deploying AI/ML systems to production",
+  "AI system evaluation",
+  "enterprise production engineering",
+  "AI engineering",
+  "ML engineering"
+  ],
+  "preferred_skills": [
+    "JavaScript",
+    "TypeScript"
+  ]
+}

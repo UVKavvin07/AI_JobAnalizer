@@ -1,0 +1,15 @@
+{
+  "job_title": "Data Scientist",
+  "organization": "Amazon",
+  "role_category": "data_science",
+  "location": "Sydney, New South Wales, Australia",
+  "work_rights_quote": null,
+  "graduation_requirement": null,
+  "experience_requirement": "2+ years of data scientist or similar role involving data extraction, analysis, statistical modeling and communication experience; 2+ years of data querying languages (e.g. SQL, Hadoop/Hive) experience; 3+ years of machine learning/statistical modeling data analysis tools and techniques, and parameters that affect their performance experience; Master's degree in a quantitative field, or Bachelor's degree and 5+ years of a quantitative field such as statistics, mathematics, data science, business analytics, economics, finance, engineering, or computer science experience; Experience applying theoretical models in an applied environment",
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "not_stated",
+  "application_status": "closed",
+  "required_skills": ["data extraction, analysis and statistical modeling", "SQL", "Hadoop","Hive", "machine learning and statistical modeling", "data analysis tools and techniques"],
+  "preferred_skills": ["Python", "Perl", "Experience in a ML or data scientist role"]
+}

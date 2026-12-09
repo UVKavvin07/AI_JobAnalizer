@@ -1,0 +1,15 @@
+{
+  "job_title": "Software Engineer",
+  "organization": "BAE Systems Australia",
+  "role_category": "software",
+  "location": "Edinburgh, South Australia, Australia (hybrid)",
+  "work_rights_quote": "Please note, as a defence security clearance is required for this role, applicants must be Australian citizens and either possess or be eligible to obtain and maintain one",
+  "graduation_requirement": null,
+  "experience_requirement": null,
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "citizen_pr_only",
+  "application_status": "not_stated",
+  "required_skills": ["C/C++", "Jira", "Bamboo", "Bitbucket", "Git", "Qt", "Clang-Tidy and Confluence", "software design patterns", "unit testing"],
+  "preferred_skills": ["Linux", "ArrayFire", "radar (OTHR)", "Defence security clearance NV1"]
+}

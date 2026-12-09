@@ -1,0 +1,23 @@
+{
+  "job_title": "Senior Machine Learning Engineer",
+  "organization": "Zendesk",
+  "role_category": "ml_ai",
+  "location": "Melbourne, Victoria, Australia (hybrid)",
+  "work_rights_quote": null,
+  "graduation_requirement": null,
+  "experience_requirement": "5+ years building production ML/AI systems, with hands-on experience in agent architectures (planning, tool dispatch, memory, error recovery).",
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "not_stated",
+  "application_status": "closed",
+  "required_skills": [
+    "agent architectures",
+    "AI system evaluation",
+    "Python",
+    "PyTorch",
+    "agent frameworks"
+  ],
+  "preferred_skills": [
+    "RL for language models"
+  ]
+}

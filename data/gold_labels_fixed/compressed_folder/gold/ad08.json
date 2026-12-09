@@ -1,0 +1,24 @@
+{
+  "job_title": "Expression of Interest: Senior Data Scientist – ML, Gen AI",
+  "organization": "Commonwealth Bank",
+  "role_category": "data_science",
+  "location": null,
+  "work_rights_quote": "We are open to international talent that would love to experience working in Australia.",
+  "graduation_requirement": null,
+  "experience_requirement": "deep hands-on data science experience",
+  "closing_date": "2026-10-10",
+  "start_date_text": null,
+  "work_rights": "full_work_rights",
+  "application_status": "closed",
+  "required_skills": [
+    "productionising machine learning models",
+    "GenAI and Agentic AI",
+    "AI tooling and coding agents",
+    "Python",
+    "SQL",
+    "MLOps and CI/CD",
+    "model monitoring",
+    "data governance and data quality"
+  ],
+  "preferred_skills": []
+}

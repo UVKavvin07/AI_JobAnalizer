@@ -1,0 +1,31 @@
+{
+  "job_title": "AI Security Specialist",
+  "organization": "Profectus",
+  "role_category": "ml_ai",
+  "location": "Canberra, Australian Capital Territory, Australia (on-site)",
+  "work_rights_quote": "Must be an Australian Citizen",
+  "graduation_requirement": null,
+  "experience_requirement": "Hands-on experience securing AI and machine learning systems, including large language models (LLMs), retrieval augmented generation (RAG) and generative AI applications",
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "citizen_pr_only",
+  "application_status": "closed",
+  "required_skills": [
+    "securing LLM, RAG and generative AI systems",
+    "AI-specific threats and controls",
+    "AI red teaming and adversarial testing",
+    "Australian Government security environments",
+    "Information Security Manual (ISM)"
+  ],
+  "preferred_skills": [
+    "Government assessment and authorisation (Authority to Operate)",
+    "Azure AI",
+    "AWS AI/ML",
+    "OWASP Top 10 for LLM Applications",
+    "MITRE ATLAS",
+    "NIST AI Risk Management Framework",
+    "ISO/IEC 42001",
+    "AI governance and assurance artefacts",
+    "cyber security, cloud security or AI certifications"
+  ]
+}

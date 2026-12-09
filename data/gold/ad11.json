@@ -1,0 +1,41 @@
+{
+  "job_title": "Senior Data Scientist",
+  "organization": "TechSoftX",
+  "role_category": "data_science",
+  "location": "Sydney, New South Wales, Australia; Melbourne, Victoria, Australia",
+  "work_rights_quote": "No visa sponsorship is available for this position. You must be a citizen or permanent resident of the country where the job is located.",
+  "graduation_requirement": null,
+  "experience_requirement": "Education: Master’s or Ph.D. degree in a quantitative field such as Computer Science, Statistics, Mathematics, Engineering, or a related discipline. Experience: 5+ years of professional experience in a Data Scientist or similar quantitative role, with a proven track record of successfully delivering end-to-end data science projects.",
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "citizen_pr_only",
+  "application_status": "closed",
+  "required_skills": [
+    "Python",
+    "NumPy",
+    "Pandas",
+    "scikit-learn",
+    "TensorFlow",
+    "PyTorch",
+    "R",
+    "SQL",
+    "relational and non-relational databases",
+    "machine learning algorithms and statistical concepts",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "MLOps tools",
+    "Spark",
+    "Hadoop"
+  ],
+  "preferred_skills": [
+    "NLP",
+    "Computer Vision",
+    "Geospatial Data",
+    "A/B testing, experimental design and causal inference",
+    "Tableau",
+    "Power BI"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "job_title": "MLOps Data Engineer",
+  "organization": "Opus Recruitment Solutions",
+  "role_category": "ml_ai",
+  "location": "Greater Sydney Area (hybrid)",
+  "work_rights_quote": null,
+  "graduation_requirement": null,
+  "experience_requirement": "5+ years of experience in Data Engineering, MLOps Engineering, or Machine Learning Platform Engineering",
+  "closing_date": null,
+  "start_date_text": null,
+  "work_rights": "not_stated",
+  "application_status": "closed",
+  "required_skills": [
+    "Databricks", 
+    "Delta Lake",
+    "Unity Catalog",
+    "FastAPI",
+    "scalable data and ML pipelines",
+    "AWS",
+    "S3",
+    "Lambda",
+    "ECS/EKS",
+    "SageMaker",
+    "Glue",
+    "Terraform",
+    "CloudFormation",
+    "ML model deployment and monitoring",
+    "recommendation and personalisation systems"
+  ],
+  "preferred_skills": []
+}
