@@ -1,0 +1,55 @@
+Cassandra Research Pty Ltd
+
+
+Artificial Intelligence Intern
+
+Australia · 1 year ago · 0 applicants
+
+No response insights available yet
+
+Remote
+Full-time
+No longer accepting applications
+
+About the job
+Company Description
+Cassandra Group is a leading Australian AI technology conglomerate, pioneering advanced solutions across tax, legal, and health sectors. With flagship platforms such as CassandraTax.com, SanaLegal.org, and SanaHealth.in, we deliver precision-driven, AI-powered advisory, compliance, and diagnostics to clients globally. Our mission is to re-engineer professional services by integrating cutting-edge artificial intelligence, multi-modal large language models, and proprietary reasoning engines, setting a new benchmark for reliability, accuracy, and innovation.
+We are headquartered in Melbourne, but our distributed teams span Australia, India, and the UAE. Our culture values radical intellectual honesty, extreme technical rigor, and relentless practical execution. This is not a corporate drone environment—expect to be challenged, mentored, and held to elite standards.
+Role Description
+This is a full-time, Remote Artificial Intelligence Internship with Cassandra Group. The intern will engage in both technical and administrative functions, supporting our R&D teams across tax, legal, and medical AI projects. You will:
+Technical Responsibilities:
+Assist in the research, design, and prototyping of AI/ML models (including LLMs, RAG systems, knowledge graphs, and ensemble methods).
+Contribute to data acquisition, annotation, cleaning, and preprocessing pipelines for structured and unstructured datasets.
+Write production-grade Python code for model training, evaluation, and deployment; contribute to API development and unit testing.
+Analyze model performance using advanced metrics, generate reports, and propose improvements.
+Support integration of AI models with web-based platforms (FastAPI, Flask, Django, React).
+Conduct literature reviews and competitive benchmarking on emerging AI architectures and technologies.
+Participate in error analysis, bias/variance reduction, and hallucination mitigation efforts for deployed models.
+Administrative Responsibilities:
+Prepare technical documentation, meeting notes, and standard operating procedures.
+Assist in project management activities: tracking progress, updating Jira/Trello boards, coordinating with remote teams.
+Support the drafting and revision of grant applications, research summaries, and internal presentations.
+Liaise with external partners, vendors, and clients for data sharing, compliance, and project coordination.
+Organize and participate in team meetings, prepare agendas, and follow up on action items.
+Support onboarding and training of new team members or junior interns.
+Assist with compliance checks, data privacy reviews, and maintenance of internal knowledge bases.
+
+Qualifications
+Education: Currently enrolled in, or recently graduated from, a Bachelor’s or Master’s program in Computer Science, Data Science, Software Engineering, Mathematics, Statistics, or a related field.
+Technical Skills:
+Strong programming skills (Python essential; experience with SQL, JavaScript, or R a plus).
+Familiarity with machine learning libraries (e.g., scikit-learn, TensorFlow, PyTorch).
+Understanding of data structures, algorithms, and software development best practices.
+Exposure to cloud platforms (AWS, GCP, Azure) and MLOps tools is advantageous.
+Analytical Abilities:
+Advanced data analysis and problem-solving skills.
+Ability to interpret technical papers and translate research into practice.
+Administrative Skills:
+Proficiency with productivity tools (Google Workspace, Microsoft Office).
+Experience with project management tools (Jira, Trello, Notion) preferred.
+Strong written and verbal communication skills.
+Other Requirements:
+Demonstrated ability to work independently and proactively in a remote environment.
+Evidence of strong teamwork and collaboration skills.
+Prior exposure to tax/legal/health AI is a plus, but not required.
+Australian work rights (citizen, PR, or valid student visa).

@@ -1,0 +1,69 @@
+Senior Data Scientist 
+
+Sydney, New South Wales, Australia · Reposted 1 month ago · Over 100 people clicked apply
+
+Promoted by hirer · Responses managed off LinkedIn
+
+Remote
+Full-time
+No longer accepting applications
+
+About the job
+Overview
+
+In the Microsoft Frontier Company Engineering team, you won’t just build software; you’ll deliver real outcomes for some of the world’s most complex organizations.
+
+We are a global team of world-class engineers who have been working in a Forward Deployed Engineering (FDE) model for more than a decade, embedding directly within customer teams to solve their toughest challenges, side-by-side, and shipping production-ready solutions in days, not months.
+
+As a Senior Data Scientist, you will help transform how organizations use data, developing models, running experiments, and driving evidence-based decisions that have measurable business impact. You’ll work in small, multidisciplinary crews alongside engineers, product managers, and domain experts, owning the full lifecycle from data discovery through to deployed solutions.
+
+Our work is powered by AI, applying the mindset and tooling across the entire development lifecycle to move from idea to production in days while maintaining the highest standards of security, quality, and trust.
+
+This Role Offers The Opportunity To
+
+Work with messy, real-world datasets and turn them into scalable, production-ready solutions 
+Run experiments that directly influence business strategy and customer outcomes 
+Collaborate with leading global organizations across industries 
+Apply the latest advancements in AI and data science to solve problems at scale 
+
+Microsoft’s mission is to empower every person and every organization on the planet to achieve more. As employees, we come together with a growth mindset, innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond.
+
+Responsibilities
+
+You will acquire the data necessary for your project plan and develop usable data sets for modeling. You’ll also update internal best practices for data collection and preparation, and contribute to data integrity conversations with customers.
+You will evaluate your team’s models using metrics tied to genuine business outcomes and recommend improvements as necessary, drive best practices for models, and develop operational models that run at scale. You’ll also conduct thorough reviews of data analysis and modeling techniques, and identify and invent new evaluation methods.
+You will research and maintain a deep knowledge of the industry, including trends and technologies, so that you can identify strategy opportunities and contribute to thought leadership best practices. You’ll also write extensible code that spans multiple features, and develop expertise in proper debugging techniques.
+You will define business, customer, and solution strategy goals, and partner with other teams to identify and explore new opportunities. You’ll also apply a customer-oriented focus to understand their needs, and help drive realistic customer expectations.
+You will embody our culture and values.
+
+Qualifications
+
+Required/Minimum Qualifications (RQs/MQs)
+
+Doctorate in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 1+ year(s) data-science experience (e.g., managing structured and unstructured data, applying statistical techniques and reporting results)
+OR Master's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 3+ years data-science experience (e.g., managing structured and unstructured data, applying statistical techniques and reporting results)
+OR Bachelor's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 5+ years data-science experience (e.g., managing structured and unstructured data, applying statistical techniques and reporting results)
+OR equivalent experience.
+2+ years customer-facing, project-delivery experience, professional services, and/or consulting experience.
+Additional Or Preferred Qualifications (PQs)
+
+Doctorate in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 3+ years data-science experience (e.g., managing structured and unstructured data, applying statistical techniques and reporting results)
+OR Master's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 5+ years data-science experience (e.g., managing structured and unstructured data, applying statistical techniques and reporting results)
+OR Bachelor's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 7+ years data-science experience (e.g., managing structured and unstructured data, applying statistical techniques and reporting results
+OR equivalent experience.
+Enjoy travel and are comfortable with travel up to 25%
+Our team prides itself on embracing a growth mindset, inspiring excellence, and encouraging everyone to share their unique viewpoints and be their authentic selves. Join us and help create life-changing innovations that impact billions around the world!
+
+At Microsoft, we are seeking people who have a passion for the positive impact technology can have on communities and for making a difference in the world. Within ISE, you will find a wide range of backgrounds, perspectives, personal and cultural experiences which are vital to our success with our customers. It’s an informal and flexible work environment and you’ll be welcome to work in the way that best enables you to get your job done.
+
+We invest in your health, wellness, and financial future by offering a competitive package including a wide range of benefits built around your personal needs and those close to you.
+
+#FDEASIA
+
+#ISEngineering
+
+#WSS
+
+This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.
+
+Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.

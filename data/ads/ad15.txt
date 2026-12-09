@@ -1,0 +1,167 @@
+Skip to content
+
+![](https://image-service-cdn.seek.com.au/19e40bb7950a546b8739a7f33b931e7e6946322b/84f95baa36baeefa0030743b4fad73000f5de52a)
+
+![TL Consulting Group logo](https://image-service-cdn.seek.com.au/d4f3fe113da5ed2b2848c446aff8cbce3f0c5dee/f3c5292cec0e05e4272d9bf9146f390d366481d0)
+
+# Junior Data Consultant / Junior Data Engineer
+
+TL Consulting Group
+
+[View all jobs](https://au.seek.com/TL-Consulting-Group-jobs/at-this-company)
+
+Location
+
+[Sydney NSW](https://au.seek.com/Data-Consultant-jobs/in-Sydney-NSW-2000) (Hybrid)
+
+Industry
+
+[Engineering - Software (Information & Communication Technology)](https://au.seek.com/jobs-in-information-communication-technology/engineering-software)
+
+Work type
+
+[Full time](https://au.seek.com/Data-Consultant-jobs/full-time)
+
+Salary
+
+[Sign in and add your expected salary to see matches](https://au.seek.com/oauth/login/?returnUrl=%2Fjob%2F95799533)
+
+Posted 28d ago
+
+[Quick apply](https://au.seek.com/job/95799533/apply)
+
+Save
+
+At TL Consulting, we simplify modern complexity with advanced, sustainable engineering. As a proudly Australian-owned consultancy with over 15 years of experience, we empower businesses to innovate and achieve measurable outcomes through scalable, cloud-native solutions. Our 50+ consultants operate across key sectors including banking, financial services & insurance (BFSI), government, retail, education, and entertainment. This cross-industry expertise allows us to deliver customer-centric solutions that combine deep technical capability with a clear understanding of each client’s strategic vision. Our approach leverages proven, scalable blueprints tailored to your business direction - enabling accelerated outcomes, maximized ROI, and sustainable long-term adoption.
+
+We maintain strategic partnerships with organizations that share our vision for a cloud-native future. Through our collaborations with Microsoft, GitHub, and Databricks, we ensure our capabilities stay aligned with evolving best practices. These partnerships also provide access to innovation programs, co-funding opportunities, and dedicated support - helping us accelerate time-to-value for our clients.
+
+**About the role**
+
+We are looking for a Junior Data Engineer / Graduate Data Consultant who is passionate about data and eager to build a career in analytics, data engineering, and business intelligence. This is an exciting opportunity to work alongside experienced consultants and data professionals, helping clients solve business challenges through data-driven insights and modern cloud-based technologies.
+
+You will gain hands-on experience with data platforms, reporting solutions, and analytics tools while developing your technical and consulting skills in a supportive and collaborative environment.
+
+**Key Responsibilities**
+
+- Assist with data collection, cleansing, analysis, and reporting to support business decision-making.
+
+- Develop and maintain dashboards and reports using Power BI, Excel, and other analytics tools.
+
+- Support data integration, ETL processes, and data quality initiatives across client projects.
+
+- Work with stakeholders to gather requirements and translate business needs into data-driven solutions.
+
+- Participate in project delivery activities, including testing, documentation, and user support.
+
+- Collaborate with senior consultants while developing expertise in Azure, Microsoft Fabric, Databricks, and modern data platforms.
+
+
+**Skills & Experience**
+
+- Bachelor’s degree in data Analytics, Computer Science, Information Technology, Engineering, or a related discipline.
+
+- Recent graduate or up to 2 years of experience in data analytics, data engineering or a related field, gained through employment, internships, or university projects.
+
+- Basic knowledge of SQL, data querying, databases, and data modelling concepts.
+
+- Exposure to Power BI, Tableau, Excel, Python, R, or similar analytics and reporting tools.
+
+- Understanding of ETL processes, data warehousing, and cloud platforms such as Azure, Fabric, Databricks.
+
+- Strong analytical and problem-solving skills with excellent attention to detail.
+
+- Effective verbal and written communication skills, with the ability to work with both technical and non-technical stakeholders.
+
+- A collaborative team player with strong organisational skills, a willingness to learn, and a genuine interest in building a career in data consulting and analytics.
+
+- Relevant certifications or training in Microsoft, Azure, Power BI, or data analytics are advantageous.
+
+
+**Why Join Us?**
+
+- Gain exposure to modern cloud, analytics, and data platforms.
+
+- Ongoing training, development, and certification opportunities.
+
+- Collaborative and supportive team culture.
+
+- Clear career progression pathways into Data Consultant, Data Engineer, Business Intelligence Consultant, or Analytics Specialist roles.
+
+
+This is a Sydney based, permanent opportunity and will be hybrid in nature. No agencies please. Candidates must have valid visa with full work rights in Australia. Visas will not be transferred or sponsored.
+
+TL Consulting Group understands the importance of fostering a diverse and inclusive workplace. We are committed to ensuring that everyone, no matter their gender, identity, sexual orientation, race, ethnicity, religion, disability, or age, has equal access to opportunities. We warmly welcome applications from all individuals, including Aboriginal and Torres Strait Islander peoples, members of the LGBTQI+ community, and individuals with disabilities.
+
+## Unlock job insights
+
+Hirer responsivenessSalary matchNumber of applicants
+
+[Sign In](https://au.seek.com/oauth/login/?returnUrl=%2Fjob%2F95799533) [Register](https://au.seek.com/oauth/register/?returnUrl=%2Fjob%2F95799533)
+
+## Employer questions
+
+Your application will include the following questions:
+
+- Which of the following statements best describes your right to work in Australia?
+
+- What's your expected annual base salary?
+
+- How many years' experience do you have as a Data Consultant?
+
+- How much notice are you required to give your current employer?
+
+
+### Company profile
+
+![Company Logo for TL Consulting Group](https://image-service-cdn.seek.com.au/2cff8db0ecfa23479954df6278a87d91585000a5)
+
+#### TL Consulting Group
+
+Information Technology Services
+
+TL Consulting Group is an independent Australian professional services company focused on providing Technical and Software Testing solutions for Australia’s leading organisations. TL Consulting Group incorporates TestLogistics as the testing division of the group, which was originally formed in 2007 to address a lack of technical and logistical testing capabilities in the testing space. TL continues to provide specialist testing services to many of Australia’s largest and best known institutions.
+
+TL offers a broad spectrum of technical and testing services, structured around a strong team of practitioners, best practices and leading technology. TL distinguishes itself from our competitors by promoting local agility, providing efficient and effective solutions for crucial areas and by ensuring the technical excellence of its employees.
+
+Whatever your IT or QA needs, we can adapt our offering to fit into your world. Our ability to create tailored solutions from our standard service catalogue allows us to keep adding value as your needs change.
+
+TL has the capability to provide a complete E2E solution for projects, streamline and extend your IT capability through the injection of technical know-how and guide you in the establishment of a Testing Centre of excellence.
+
+Our philosophy is:
+
+•best foot forward always;
+
+•understand your business and project objectives;
+
+•minimise your time to market;
+
+•minimise your risk and
+
+•be flexible
+
+Source: this is an extract from the company’s own website.
+
+TL Consulting Group is an independent Australian professional services company focused on providing Technical and Software Testing solutions for Australia’s leading organisations. TL Consulting Group incorporates TestLogistics as the testing division of the group, which was originally formed in 2007 to address a lack of technical and logistical testing capabilities in the testing space. TL continues to provide specialist testing services to many of Australia’s largest and best known institutions.
+
+TL offers a broad spectrum of technical and testing services, structured around a strong team of practitioners, best practices and leading technology. TL distinguishes itself from our competitors by promoting local agility, providing efficient and effective solutions for crucial areas and by ensuring the technical excellence of its employees.
+
+Whatever your IT or QA needs, we can adapt our offering to fit into your world. Our ability to create tailored solutions from our standard service catalogue allows us to keep adding value as your needs change.
+
+TL has the capability to provide a complete E2E solution for projects, streamline and extend your IT capability through the injection of technical know-how and guide you in the establishment of a Testing Centre of excellence.
+
+Our philosophy is:
+
+•best foot forward always;
+
+•understand your business and project objectives;
+
+•minimise your time to market;
+
+•minimise your risk and
+
+•be flexible
+
+Source: this is an extract from the company’s own website.
+
+[More about this company⁠](https://au.seek.com/companies/tl-consulting-group-438677)

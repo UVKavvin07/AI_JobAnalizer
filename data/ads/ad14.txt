@@ -1,0 +1,185 @@
+Skip to content
+
+![](https://image-service-cdn.seek.com.au/71fcf1dae43d238792485666c04f7f6b3204c7d7/27498f73a428fde91bc919f58b10e7ead549cc5f)
+
+![TFE Hotels logo](https://image-service-cdn.seek.com.au/c631c35f9ba47d2fdca985f7fa42b36a0955be89/f3c5292cec0e05e4272d9bf9146f390d366481d0)
+
+# Junior Software Engineer
+
+TFE Hotels
+
+[3.3](https://au.seek.com/companies/tfe-hotels-435841/reviews?jobId=96321339) [View all jobs](https://au.seek.com/TFE-Hotels-jobs/at-this-company)
+
+Location
+
+[Ultimo, Sydney NSW](https://au.seek.com/Software-Engineer-jobs/in-Ultimo-NSW-2007)
+
+Industry
+
+[Engineering - Software (Information & Communication Technology)](https://au.seek.com/jobs-in-information-communication-technology/engineering-software)
+
+Work type
+
+[Full time](https://au.seek.com/Software-Engineer-jobs/full-time)
+
+Salary
+
+[Sign in and add your expected salary to see matches](https://au.seek.com/oauth/login/?returnUrl=%2Fjob%2F96321339)
+
+Posted 1d ago
+
+[Apply⁠](https://au.seek.com/job/96321339/apply)
+
+Save
+
+**Launch your career by building technology that helps transform how a global hospitality business works.**
+
+At TFE Hotels, we're proud to be one of Australia's leading global hospitality groups. We combine local spirit with international opportunity. We're passionate about people and the experiences we create together, where individuality is celebrated and collaboration comes naturally. Here, you'll be supported to grow, learn and make a real impact with the tools, development and benefits to help you thrive.
+
+**About the role**
+
+We're looking for a curious and motivated Junior Software Engineer to join our Technology team. This is an opportunity for a recent graduate or early-career engineer to gain hands-on experience building real solutions that make a measurable difference to how our business runs.
+
+Working alongside experienced engineers, you'll contribute to guest- and team-facing applications, APIs, integrations, workflow automations and AI-enabled solutions. Through structured coaching and practical experience, you'll build your capability across modern cloud, application and integration technologies.
+
+We're a small Technology team within a hospitality business, rather than a traditional software company. You'll learn to work through changing priorities, help shape solutions when the path is not yet fully defined and partner directly with hotel and corporate teams to understand the problems that matter.
+
+**\*\*We welcome applications from candidates who hold unrestricted working rights in Australia. Please note that TFE Hotels is unable to offer visa sponsorship for this position**
+
+**What you'll make happen**
+
+• Build and test product features, integrations, APIs and workflow automations with guidance from experienced engineers.
+
+• Contribute to web and mobile applications used by guests and team members, from design and development through to testing and release.
+
+• Write clean, well-documented code and low-code workflows that follow team standards.
+
+• Support AI-enabled solutions, including prompt design, responsible use and testing of AI outputs.
+
+• Work with Business Analysts and hotel and corporate teams to understand processes, define requirements and identify manual effort that can be removed.
+
+• Create and run test cases, including integration and regression testing, and help resolve issues in production.
+
+• Maintain clear technical documentation and practical support guides.
+
+• Use source control, CI/CD pipelines and agile delivery practices while building your skills across Microsoft Azure, applications, APIs, automation and AI.
+
+**What you'll bring**
+
+• Foundational programming skills in at least one language, such as Python, C#, JavaScript or TypeScript.
+
+• An understanding of APIs, common data formats such as JSON or XML, and basic cloud concepts.
+
+• A curious, analytical approach to problem-solving and a willingness to test, learn and improve.
+
+• Clear written and verbal communication, with the confidence to ask questions and share ideas.
+
+• The ability to work collaboratively, respond positively to changing priorities and take ownership of agreed work.
+
+• A responsible approach to data, privacy, security and the use of digital and AI tools.
+
+**Experience and qualifications**
+
+• A degree in Computer Science, Software Engineering, Information Systems or a related field, or equivalent practical experience.
+
+• Up to two years' experience, including internships, graduate programs, university assignments or personal projects.
+
+**The following experience is helpful but not essential:**
+
+• Exposure to Microsoft Azure or another cloud platform.
+
+• Exposure to web or mobile application development using technologies such as React, .NET or Node.js.
+
+• Experience with Git, SQL or low-code tools such as Power Automate.
+
+• Familiarity with LLM APIs or AI-assisted development tools.
+
+• An interest in hospitality, travel or customer experience.
+
+**The benefits**
+
+At TFE Hotels, we believe work should feel good for our guests and for our people. This is a place where you can be yourself, feel supported and build a career that grows as you do.
+
+**• More value every day:** Enjoy hotel stays, dining discounts, entertainment savings and everyday deals that support your wellbeing and help your money go further.
+
+**• Flexibility & wellbeing:** Supportive leave options give you time to recharge, reset and prioritise life outside work.
+
+**• Real career growth:** Development through ACADEME and Genie offers hands-on experience, clear pathways and flexible learning to build your career your way.
+
+**• Strong culture, global opportunities:** Be heard in a flat, collaborative culture while accessing global career experiences, travel opportunities and purpose-led work.
+
+**Ready to build your career with us?**
+
+A place to belong, to grow and to go further, your way. Apply now and discove...
+
+## Unlock job insights
+
+Hirer responsivenessSalary matchNumber of applicants
+
+[Sign In](https://au.seek.com/oauth/login/?returnUrl=%2Fjob%2F96321339) [Register](https://au.seek.com/oauth/register/?returnUrl=%2Fjob%2F96321339)
+
+### Company profile
+
+![Company Logo for TFE Hotels](https://image-service-cdn.seek.com.au/c631c35f9ba47d2fdca985f7fa42b36a0955be89/f3c5292cec0e05e4272d9bf9146f390d366481d0)
+
+#### TFE Hotels
+
+3.3·[66 reviews](https://au.seek.com/companies/tfe-hotels-435841/reviews?jobId=96321339)
+
+Hotel & Accommodation Services1,001-5,000 employees
+
+We're hoteliers at heart. At TFE Hotels, that means turning every stay into a home away from home, and building careers that are just as memorable as the experiences we create for our guests.
+
+Headquartered in Sydney, we're the only Australian-based hotel group with end-to-end hotel development expertise under one roof. With 80+ hotels, 12+ brands and operations across 11+ countries, we're growing globally.
+
+But what really sets us apart is our people.
+
+We invest in talent, celebrate individuality and create space for everyone to grow.
+
+Together, we're forever reimagining hospitality, creating opportunities to learn, make your impact and shape what's next.
+
+We're hoteliers at heart. At TFE Hotels, that means turning every stay into a home away from home, and building careers that are just as memorable as the experiences we create for our guests.
+
+Headquartered in Sydney, we're the only Australian-based hotel group with end-to-end hotel development expertise under one roof. With 80+ hotels, 12+ brands and operations across 11+ countries, we're growing globally.
+
+But what really sets us apart is our people.
+
+We invest in talent, celebrate individuality and create space for everyone to grow.
+
+Together, we're forever reimagining hospitality, creating opportunities to learn, make your impact and shape what's next.
+
+Perks and benefits
+
+Forever Reimagining Benefits
+
+Flexible Work Arrangements
+
+Learning & Career Progression
+
+Leave Options
+
+Enhanced Parental Leave
+
+Wellbeing
+
+Recognition
+
+[More about this company⁠](https://au.seek.com/companies/tfe-hotels-435841)
+
+## Report this job advert
+
+Be carefulDon’t provide your bank or credit card details when applying for jobs.[Learn how to protect yourself](https://au.seek.com/security-hub#protect-yourself-online)
+
+Report this job ad⁠
+
+**Your email address**
+
+**Reason for reporting job**
+
+Please selectFraudulentDiscriminationMisleadingSalary below minimum wage
+
+**Additional comments**
+
+To help fast track investigation, please include here any other relevant details that prompted you to report this job ad as fraudulent / misleading / discriminatory / salary below minimum wage.
+
+Report jobCancel

@@ -1,0 +1,106 @@
+Skip to content
+
+# Graduate/ Junior Software Engineer
+
+FinXL IT Professional Services
+
+[View all jobs](https://au.seek.com/FinXL-IT-Professional-Services-jobs/at-this-company)
+
+Location
+
+[Sydney NSW](https://au.seek.com/Software-Engineer-jobs/in-Sydney-NSW-2000) (Hybrid)
+
+Industry
+
+[Engineering - Software (Information & Communication Technology)](https://au.seek.com/jobs-in-information-communication-technology/engineering-software)
+
+Work type
+
+[Full time](https://au.seek.com/Software-Engineer-jobs/full-time)
+
+Salary
+
+[Sign in and add your expected salary to see matches](https://au.seek.com/oauth/login/?returnUrl=%2Fjob%2F96264189)
+
+Posted 5d ago
+
+[Quick apply](https://au.seek.com/job/96264189/apply)
+
+Save
+
+**About FinXL IT Professional Services**
+
+FinXL IT Professional Services is a proudly Australian IT consultancy that partners with clients to bridge the gap between business needs and technology capabilities. Established in 2003 with offices across Australia and New Zealand, we deliver high-value ICT services and innovative solutions across banking, financial services, government, telecommunications, and enterprise sectors.
+
+**The Opportunity**
+
+Looking to launch or accelerate your software engineering career in a financial services? FinXL is seeking a sharp, analytical **Graduate/** **Junior Software Engineer** to join our engineering squad in Sydney on a full-time basis with hybrid working arrangements.
+
+In this role, you will help build, test, and support the Java services, Kafka integrations, and APIs that move and transform critical data across distributed systems.
+
+We are looking for curious, fast-learning engineers who think logically, pick up new domains quickly, and take proactive ownership when solving complex technical problems.
+
+**What You Will Do**
+
+- Build, enhance, and support back-end **Core Java** services, **Kafka** event integrations, and APIs that ingest, enrich, and distribute market data to downstream consumers.
+
+- Write and maintain automated tests to ensure high code quality, reliability, and performance across distributed services.
+
+- Work within Linux/Unix environments, using shell scripting and SQL to query relational databases, validate data flows, and investigate issues.
+
+- Collaborate closely with senior engineers, analysts, and Agile squad members to debug production issues, share L3 support, and continuously improve system observability.
+
+
+**What You Will Bring**
+
+- **Graduate-level up to 3 years of commercial or practical software engineering experience** (Computer Science, Software Engineering, or related degree/background).
+
+- A sharp, analytical mindset-you are quick on your feet, enjoy reasoning through complex logic, and proactively take initiative to solve problems without waiting to be asked.
+
+- Solid foundational programming skills in **Core Java**.
+
+- Practical experience or strong familiarity with **SQL** and relational databases, as well as **Linux/Unix** environments and shell scripting.
+
+- Exposure to (or eagerness to learn) event-driven architectures ( **Kafka / Avro**), APIs, and **automation testing**.
+
+- Clear, effective communication skills and a collaborative attitude in an Agile team setting.
+
+
+**Bonus Points (Nice to Have, Not Essential)**
+
+- Exposure to observability and monitoring tools (e.g., ELK, Grafana).
+
+- Familiarity with AI-assisted coding tools to boost development efficiency and code consistency.
+
+- Experience using Agile delivery tools such as Jira and Confluence.
+
+
+**How to Apply**
+
+If you are a sharp, driven early-career Software Engineer ready to grow your skills in a supportive, high-impact engineering team, click **Apply Now** to submit your CV. Full Australian working rights are required for this permanent role.
+
+Job number (S4)
+
+## Unlock job insights
+
+Hirer responsivenessSalary matchNumber of applicants
+
+[Sign In](https://au.seek.com/oauth/login/?returnUrl=%2Fjob%2F96264189) [Register](https://au.seek.com/oauth/register/?returnUrl=%2Fjob%2F96264189)
+
+## Report this job advert
+
+Be carefulDon’t provide your bank or credit card details when applying for jobs.[Learn how to protect yourself](https://au.seek.com/security-hub#protect-yourself-online)
+
+Report this job ad⁠
+
+**Your email address**
+
+**Reason for reporting job**
+
+Please selectFraudulentDiscriminationMisleadingSalary below minimum wage
+
+**Additional comments**
+
+To help fast track investigation, please include here any other relevant details that prompted you to report this job ad as fraudulent / misleading / discriminatory / salary below minimum wage.
+
+Report jobCancel
