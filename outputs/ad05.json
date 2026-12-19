@@ -1,0 +1,52 @@
+{
+  "ad_id": "ad05",
+  "status": "ok",
+  "job": {
+    "job_title": "AI Security Specialist",
+    "organization": "Profectus",
+    "role_category": "other",
+    "location": "Canberra, Australian Capital Territory, Australia",
+    "work_rights_quote": "Must be an Australian Citizen",
+    "graduation_requirement": null,
+    "experience_requirement": "Hands-on experience securing AI and machine learning systems, including large language models (LLMs), retrieval augmented generation (RAG) and generative AI applications",
+    "closing_date": null,
+    "start_date_text": null,
+    "work_mode": "on_site",
+    "work_rights": "citizen_pr_only",
+    "application_status": "closed",
+    "required_skills": [],
+    "preferred_skills": [
+      "Azure AI",
+      "AWS AI/ML",
+      "OWASP Top 10 for LLM Applications",
+      "MITRE ATLAS",
+      "NIST AI Risk Management Framework",
+      "ISO/IEC 42001"
+    ],
+    "required_capabilities": [
+      "AI system security review",
+      "AI red teaming",
+      "adversarial testing",
+      "LLM and RAG security",
+      "AI-specific threat and control design",
+      "guardrail design",
+      "AI model and data leakage assessment",
+      "security assessment and authorisation support",
+      "AI assurance artefact production",
+      "risk advice reporting",
+      "concurrent project management"
+    ],
+    "preferred_capabilities": [
+      "Government assessment and authorisation support",
+      "AI governance and assurance artefacts",
+      "AI security framework knowledge"
+    ]
+  },
+  "needs_review": false,
+  "errors": [
+    "1 validation error for JobValidator\npreferred_capabilities.0\n  String should have at most 60 characters [type=string_too_long, input_value='Defence or Australian Go...d authorisation support', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_too_long"
+  ],
+  "attempts": 2,
+  "input_tokens": 12283,
+  "output_tokens": 1305
+}
