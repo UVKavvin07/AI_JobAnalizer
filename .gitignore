@@ -12,3 +12,6 @@ venv/
 # Secrets
 .env
 .env.*
+
+# Backups written by gold_tools.py migrate --write
+data/gold/.backup/
