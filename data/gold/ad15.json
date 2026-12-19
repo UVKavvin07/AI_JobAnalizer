@@ -8,8 +8,11 @@
   "experience_requirement": "Bachelor’s degree in data Analytics, Computer Science, Information Technology, Engineering, or a related discipline. Recent graduate or up to 2 years of experience in data analytics, data engineering or a related field, gained through employment, internships, or university projects",
   "closing_date": null,
   "start_date_text": null,
+  "work_mode": "not_stated",
   "work_rights": "full_work_rights",
   "application_status": "not_stated",
-  "required_skills": ["SQL", "data querying", "databases", "data modelling concepts.", "Power BI", "Tableau", "Excel", "Python", "R", "ETL processes", "data warehousing", "cloud platforms", "Azure", "Fabric", "Databricks"],
-  "preferred_skills": ["Relevant certifications or training in Microsoft, Azure, Power BI, or data analytics are advantageous"]
+  "required_skills": ["SQL", "data querying", "databases", "Power BI", "Tableau", "Excel", "Python", "R",  "Azure", "Fabric", "Databricks"],
+  "preferred_skills": [],
+  "required_capabilities": ["data modelling concepts", "ETL processes", "data warehousing", "cloud platforms"],
+  "preferred_capabilities": ["Relevant certifications in Microsoft Azure, Power BI"]
 }

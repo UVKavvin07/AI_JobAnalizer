@@ -8,8 +8,11 @@
   "experience_requirement": "Graduate-level up to 3 years of commercial or practical software engineering experience** (Computer Science, Software Engineering, or related degree/background)",
   "closing_date": null,
   "start_date_text": null,
+  "work_mode": "not_stated",
   "work_rights": "full_work_rights",
   "application_status": "not_stated",
   "required_skills": ["Java", "SQL", "relational databases", "Linux/Unix", "Shell scripting", "Kafka", "Avro", "APIs", "Automation Testing"],
-  "preferred_skills": ["ELK", "Grafana", "AI-assisted coding", "Jira", "Confluence"]
+  "preferred_skills": ["ELK", "Grafana", "Jira", "Confluence"],
+  "required_capabilities": [],
+  "preferred_capabilities": [ "AI-assisted coding"]
 }

@@ -2,14 +2,17 @@
   "job_title": "AI Security Specialist",
   "organization": "Profectus",
   "role_category": "other",
-  "location": "Canberra, Australian Capital Territory, Australia (on-site)",
+  "location": "Canberra, Australian Capital Territory, Australia",
   "work_rights_quote": "Must be an Australian Citizen",
   "graduation_requirement": null,
   "experience_requirement": "Hands-on experience securing AI and machine learning systems, including large language models (LLMs), retrieval augmented generation (RAG) and generative AI applications",
   "closing_date": null,
   "start_date_text": null,
+  "work_mode": "on_site",
   "work_rights": "citizen_pr_only",
   "application_status": "not_stated",
-  "required_skills": ["securing LLM, RAG and generative AI systems", "AI-specific threats and controls", "AI red teaming and adversarial testing","prompt injection", "jailbreaking", "data poisoning", "model and data leakage", "insecure tool or agent integration", "guardrail design", "AI red teaming", "adversarial testing", "Information Security Manual (ISM) and Australian Government security requirements"],
-  "preferred_skills": ["Azure AI", "AWS AI/ML", "OWASP Top 10 for LLM Applications", "MITRE ATLAS", "the NIST AI Risk Management Framework or ISO/IEC 42001", "AI governance", "assurance artefacts", "cyber security, cloud security or AI certifications"]
+  "required_skills": [],
+  "preferred_skills": ["Azure AI", "AWS AI/ML", "MITRE ATLAS", "ISO/IEC 42001", "OWASP Top 10 for LLM Applications"],
+  "required_capabilities": ["securing LLM, RAG and generative AI systems", "AI-specific threats and controls", "insecure tool or agent integration", "ISM and Australian Government security requirements", "prompt injection", "jailbreaking", "data poisoning", "model and data leakage", "guardrail design", "AI red teaming and adversarial testing"],
+  "preferred_capabilities": ["the NIST AI Risk Management Framework", "AI governance", "assurance artefacts", "cyber security certifications", "cloud security certifications","AI certifications"]
 }

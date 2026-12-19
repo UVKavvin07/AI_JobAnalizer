@@ -8,22 +8,11 @@
   "experience_requirement": "deep hands-on data science experience",
   "closing_date": "2026-10-10",
   "start_date_text": null,
+  "work_mode": "not_stated",
   "work_rights": "open_to_international",
   "application_status": "closed",
-  "required_skills": [
-    "deep hands-on data science experience",
-    "machine learning",
-    "GenAI",
-    "Agentic AI",
-    "working with ambiguity",
-    "shaping solution options",
-    "designing, developing and productionising machine learning models",
-    "AI tooling and coding agents",
-    "Python",
-    "SQL",
-    "MLOps and CI/CD",
-    "model monitoring",
-    "data governance and data quality"
-  ],
-  "preferred_skills": []
+  "required_skills": ["Python", "SQL"],
+  "preferred_skills": [],
+  "required_capabilities": ["deep hands-on data science experience","working with ambiguity", "shaping solution options",  "designing, developing and productionising ml models","data governance and data quality", "MLOps and CI/CD", "machine learning", "GenAI", "Agentic AI",  "AI tooling", "coding agents",  "model monitoring"],
+  "preferred_capabilities": []
 }

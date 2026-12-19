@@ -8,8 +8,11 @@
   "experience_requirement": "Level 3 : Data scientist, Machine Learning Engineer, AI Specialist; Level 2 : Data Analyst, Business Intelligence Analyst, Analytics Engineer,;",
   "closing_date": null,
   "start_date_text": null,
+  "work_mode": "not_stated",
   "work_rights": "not_stated",
   "application_status": "expression_of_interest",
-  "required_skills": ["Data Analysis", "Statistical Analysis", "Predictive Modeling", "BI reporting and visualization", "Analytics Pipeline Management", "Machine Learning system"," AI Development"],
-  "preferred_skills": ["BI Tools", "Tableu", "Power BI", "MLOps"]
+  "required_skills": [],
+  "preferred_skills": ["Tableu", "Power BI"],
+  "required_capabilities": ["Data Analysis", "Statistical Analysis", "Predictive Modeling", "BI reporting and visualization", "Analytics Pipeline Management", "Machine Learning system", " AI Development"],
+  "preferred_capabilities": ["MLOps", "BI Tools"]
 }

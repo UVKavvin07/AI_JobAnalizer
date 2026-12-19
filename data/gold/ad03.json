@@ -2,26 +2,17 @@
   "job_title": "Staff Machine Learning Engineer (Platform)",
   "organization": "Neara",
   "role_category": "ml_ai",
-  "location": "Sydney, New South Wales, Australia (hybrid)",
+  "location": "Sydney, New South Wales, Australia",
   "work_rights_quote": null,
   "graduation_requirement": null,
   "experience_requirement": "Significant hands-on experience building and operating training pipelines, distributed compute, model serving, and monitoring systems at scale.",
   "closing_date": null,
   "start_date_text": null,
+  "work_mode": "hybrid",
   "work_rights": "not_stated",
   "application_status": "not_stated",
-  "required_skills": [
-    "training pipelines, distributed compute and model serving",
-    "custom CUDA kernel optimisation",
-    "production model monitoring and data quality frameworks",
-    "Python",
-    "PyTorch",
-    "system design",
-    "AWS",
-    "GCP",
-    "Azure",
-    "Kubernetes",
-    "Docker"
-  ],
-  "preferred_skills": []
+  "required_skills": ["Python", "PyTorch", "AWS", "GCP", "Azure", "Kubernetes", "Docker"],
+  "preferred_skills": [],
+  "required_capabilities": ["training pipelines","distributed compute", "model serving", "custom CUDA kernel optimisation", "production model monitoring", "data quality frameworks","system design", "Kernel optimization"],
+  "preferred_capabilities": []
 }

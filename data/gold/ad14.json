@@ -8,8 +8,11 @@
   "experience_requirement": "A degree in Computer Science, Software Engineering, Information Systems or a related field, or equivalent practical experience. Up to two years' experience, including internships, graduate programs, university assignments or personal projects",
   "closing_date": null,
   "start_date_text": null,
+  "work_mode": "not_stated",
   "work_rights": "full_work_rights",
   "application_status": "not_stated",
-  "required_skills": ["Python", "C#", "JavaScript or TypeScript", "JSON", "XML", "basic cloud concepts"],
-  "preferred_skills": ["Microsoft Azure", "React", ".NET or Node.js", "Git", "SQL", "Power Automate", "LLM APIs or AI-assisted development tools"]
+  "required_skills": ["Python", "C#", "JavaScript", "TypeScript", "JSON", "XML"],
+  "preferred_skills": ["Microsoft Azure", "React", ".NET ","Node.js", "Git", "SQL", "Power Automate"],
+  "required_capabilities": ["basic cloud concepts"],
+  "preferred_capabilities": ["LLM APIs or AI-assisted development tools"]
 }
