@@ -15,3 +15,6 @@ venv/
 
 # Backups written by gold_tools.py migrate --write
 data/gold/.backup/
+
+#streamlit 
+.streamlit/Secrets.toml

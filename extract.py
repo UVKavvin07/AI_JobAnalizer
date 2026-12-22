@@ -46,27 +46,17 @@ client = anthropic.Anthropic(max_retries=API_MAX_RETRIES)
 # ---------------------------------------------------------------------------
 @dataclass
 class LLMReply:
-    # TODO: fields
-    tool_input:    dict | None   # — the extracted data (None if no tool_use block)
-    tool_use_id:   str | None    # — needed to send a tool_result on retry
-    stop_reason:   str           # — watch for "max_tokens"
+    tool_input:    dict | None   # the extracted data (None if no tool_use block)
+    tool_use_id:   str | None    # needed to send a tool_result on retry
+    stop_reason:   str           # watch for "max_tokens"
     input_tokens:  int
     output_tokens: int
-    raw_content:   list[Any]     # — response.content, appended to messages on retry
+    raw_content:   list[Any]     # response.content, appended to messages on retry
 
 # ---------------------------------------------------------------------------
 # The result for one ad (what gets printed and saved)
 # ---------------------------------------------------------------------------
 class ExtractionResult(BaseModel):
-    # TODO: fields
-    #   ad_id:          str
-    #   status:         "ok" | "fallback" | "failed"
-    #   job:            JobValidator | None
-    #   needs_review:   bool (default False)
-    #   errors:         list[str] (default empty — use default_factory)
-    #   attempts:       int
-    #   input_tokens:   int (total across all attempts)
-    #   output_tokens:  int (total across all attempts)
     ad_id: str
     status: Literal["ok", "fallback", "failed"]
     job: JobValidator | None
@@ -81,14 +71,10 @@ class ExtractionResult(BaseModel):
 # 1. One API call
 # ---------------------------------------------------------------------------
 def call_claude(messages: list[dict]) -> LLMReply:
-    """Send the conversation so far; return the parts of the response we need.
+    """Send the conversation so far with forced tool use and return an LLMReply.
 
-    TODO:
-    - client.messages.create(...) with model, max_tokens, temperature,
-      system=SYSTEM_PROMPT, tools=[JOB_TOOL],
-      tool_choice forcing TOOL_NAME, messages=messages
-    - find the block with type "tool_use" in response.content (may be missing)
-    - build and return an LLMReply (tokens come from response.usage)
+    Captures the first `tool_use` block (if present), stop reason, token usage,
+    and raw content blocks for potential retries.
     """
     response = client.messages.create(
         model = MODEL,
@@ -122,12 +108,9 @@ def call_claude(messages: list[dict]) -> LLMReply:
 # 2. Validation
 # ---------------------------------------------------------------------------
 def validate(tool_input: dict, ad_text: str) -> JobValidator:
-    """Validate the model's output against the schema.
+    """Validate a tool-input dict against JobValidator using the ad text for quote checks.
 
-    TODO:
-    - JobValidator.model_validate(...) — tool input is a DICT, not a JSON string
-    - pass the ad text as context (otherwise the quote check silently does nothing)
-    - let ValidationError propagate; the caller decides what to do
+    Lets ValidationError propagate so the caller can decide whether to retry or fall back.
     """
     return JobValidator.model_validate(tool_input, context={"ad_text":ad_text})
    
@@ -137,15 +120,10 @@ def validate(tool_input: dict, ad_text: str) -> JobValidator:
 # 3. Retry message
 # ---------------------------------------------------------------------------
 def build_retry_messages(reply: LLMReply, error_text: str) -> list[dict]:
-    """The two messages to append after a failed attempt.
+    """Build the assistant and user turns to append after a failed tool call.
 
-    TODO: return a list of two dicts:
-    1. role "assistant", content = reply.raw_content (the model's own failed call)
-    2. role "user", content = a list with ONE tool_result block:
-         type "tool_result", tool_use_id = reply.tool_use_id,
-         content = the error text + an instruction to call TOOL_NAME again,
-         is_error = True
-    API rule: after a tool_use, the next user message MUST contain the matching tool_result.
+    The API requires that a `tool_use` turn be followed by a matching `tool_result`
+    in the next user message, so `error_text` is sent with `is_error=True`.
     """
     retry_content = (
         f"{error_text}\n\n"
@@ -176,16 +154,12 @@ def build_no_tool_retry_messages(reply: LLMReply) -> list[dict]:
 # ---------------------------------------------------------------------------
 def fallback(ad_id: str, last_input: dict | None, ad_text: str, errors: list[str],
              attempts: int, input_tokens: int, output_tokens: int) -> ExtractionResult:
-    """Called after every retry has failed.
+    """Apply the safe-state fallback after all retries are exhausted.
 
-    TODO:
-    - if there is no last_input at all → status "failed"
-    - otherwise copy last_input and set the safe values:
-        work_rights → "not_stated", work_rights_quote → None
-    - validate the patched copy AGAIN (the original failure may be in another field)
-        - passes → status "fallback", needs_review=True
-        - fails  → status "failed", job=None, needs_review=True, add this error too
-    - always carry over errors, attempts and token totals
+    If there is no previous tool input, returns status="failed". Otherwise copies
+    `last_input`, resets `work_rights` to "not_stated" and `work_rights_quote` to
+    None, and re-validates: returns status="fallback" (flagged for review) if it
+    now passes, or status="failed" if another field is still invalid.
     """
     if last_input is None:
         return ExtractionResult(
@@ -219,12 +193,14 @@ def fallback(ad_id: str, last_input: dict | None, ad_text: str, errors: list[str
             output_tokens=output_tokens,
         )
 
+    fallback_errors = list(errors)
+    fallback_errors.append("fallback: work_rights reset to not_stated")
     return ExtractionResult(
         ad_id=ad_id,
         status="fallback",
         job=job,
         needs_review=True,
-        errors=errors,
+        errors=fallback_errors,
         attempts=attempts,
         input_tokens=input_tokens,
         output_tokens=output_tokens,
@@ -237,25 +213,16 @@ def fallback(ad_id: str, last_input: dict | None, ad_text: str, errors: list[str
 def extract(ad_id: str, ad_text: str,
             call_llm: Callable[[list[dict]], LLMReply] = call_claude,
             max_retries: int = MAX_RETRIES) -> ExtractionResult:
-    """Extract one ad. `call_llm` can be replaced by a fake in tests (no API cost).
+    """Extract and validate one job ad, retrying on errors and falling back if needed.
 
-    TODO, in order:
-    1. messages = [one user message built with build_user_message(ad_text)]
-    2. set up: errors list, token counters, last_input
-    3. loop for 1 + max_retries attempts:
-       a. reply = call_llm(messages); add its tokens to the totals
-       b. if stop_reason is "max_tokens" or there is no tool_input:
-            record an error, and decide how to continue (a retry message needs a tool_use_id)
-       c. remember reply.tool_input as last_input
-       d. try validate(...)
-            success → return ExtractionResult(status="ok", ...)
-            ValidationError → record str(error); extend messages with build_retry_messages(...)
-    4. after the loop → return fallback(...)
+    `call_llm` can be replaced with a fake callable in tests to avoid API calls.
+    Fails fast on `max_tokens` truncation, reminds the model in plain text if it
+    omits the tool call, and sends validation errors back as a `tool_result`.
     """
     messages = [{"role":"user", "content": build_user_message(ad_text)}]
     errors = []
     input_tokens = 0
-    op_tokens = 0
+    output_tokens = 0
     last_input = None
 
     attempts_made = 0
@@ -264,7 +231,7 @@ def extract(ad_id: str, ad_text: str,
         attempts_made = attempt + 1
         reply = call_llm(messages)
         input_tokens = input_tokens + reply.input_tokens
-        op_tokens = op_tokens + reply.output_tokens
+        output_tokens = output_tokens + reply.output_tokens
 
         # Case A: output cut off. Fail fast instead of retrying:
         # - the output length comes from the ad, so a retry would most likely be cut off again,
@@ -296,12 +263,13 @@ def extract(ad_id: str, ad_text: str,
                 job=job,
                 needs_review=False,
                 errors=errors,
-                attempts=attempt + 1,
+                attempts=attempts_made,
                 input_tokens=input_tokens,
-                output_tokens=op_tokens,
+                output_tokens=output_tokens,
             )
         except ValidationError as error:
             errors.append(str(error))
+            # Guard against malformed tool_use blocks (or test fakes) missing an id.
             if attempt < max_retries and reply.tool_use_id is not None:
                 messages.extend(build_retry_messages(reply, str(error)))    
     return fallback(
@@ -311,19 +279,14 @@ def extract(ad_id: str, ad_text: str,
         errors=errors,
         attempts=attempts_made,  # the real count: the loop can stop early on max_tokens
         input_tokens=input_tokens,
-        output_tokens=op_tokens,
+        output_tokens=output_tokens,
     )
 
 # ---------------------------------------------------------------------------
 # 6. Saving
 # ---------------------------------------------------------------------------
 def save_result(result: ExtractionResult, output_dir: Path = OUTPUT_DIR) -> Path:
-    """Write the result to outputs/<ad_id>.json and return the path.
-
-    TODO:
-    - create the folder if needed
-    - write result.model_dump_json(indent=2) with utf-8 encoding
-    """
+    """Write the result JSON to `<output_dir>/<ad_id>.json` and return the path."""
     output_path = Path(output_dir)
     output_path.mkdir(parents=True, exist_ok=True)
 
@@ -336,29 +299,29 @@ def save_result(result: ExtractionResult, output_dir: Path = OUTPUT_DIR) -> Path
 # 7. Command line
 # ---------------------------------------------------------------------------
 def main(argv: list[str]) -> int:
-    """python extract.py data/ads/ad01.txt
-
-    TODO:
-    - check exactly one argument was given; print usage and return 2 if not
-    - read the ad file (utf-8); ad_id = the file name without extension
-    - result = extract(ad_id, ad_text)
-    - print a short summary: status, attempts, tokens, errors (if any)
-    - save_result(result) and print where it was saved
-    - return 0 if status is "ok", 1 otherwise
-    """
-    if len(argv) == 1:
-        with open(argv[0], "r", encoding = "utf-8") as f:
-            ad_text = f.read()
-            ad_id = Path(argv[0]).stem
-            result = extract(ad_id,ad_text)
-            save_result(result)
-            print(result)
-            if result.status == "ok":
-                return 0
-            else:
-                return 1
-    else:
+    """python extract.py data/ads/ad01.txt"""
+    if len(argv) != 1:
+        print("Usage: python extract.py <path-to-ad-file>")
         return 2
+
+    ad_path = Path(argv[0])
+    ad_text = ad_path.read_text(encoding="utf-8")
+    ad_id = ad_path.stem
+
+    result = extract(ad_id, ad_text)
+    print(
+        f"{result.ad_id}: status={result.status}, attempts={result.attempts}, "
+        f"tokens={result.input_tokens} in / {result.output_tokens} out"
+    )
+    if result.errors:
+        print("Errors:")
+        for error in result.errors:
+            print(f"  - {error}")
+
+    saved_path = save_result(result)
+    print(f"Saved to {saved_path}")
+
+    return 0 if result.status == "ok" else 1
     
 
 if __name__ == "__main__":
